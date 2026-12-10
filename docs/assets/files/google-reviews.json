@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:01:25.180Z",
+  "updatedAt": "2026-12-10T19:54:47.801Z",
   "reviews": [
     {
       "position": 1,
@@ -28,6 +28,30 @@
     },
     {
       "position": 2,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xJM1UyUjNhVkZSWkY5WlpFRjFlbXh0UzFZMWNHYxAB!2m1!1s0x0:0x1a6df86c6eb55741!3m1!1s2@1:CAIQACodChtycF9oOlI3U2R3aVFRZF9ZZEF1emxtS1Y1cGc%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "4 months ago",
+      "iso_date": "2026-08-10T08:33:41Z",
+      "iso_date_of_last_edit": "2026-08-10T08:33:41Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xJM1UyUjNhVkZSWkY5WlpFRjFlbXh0UzFZMWNHYxAB",
+      "user": {
+        "name": "Bee van Theren",
+        "link": "https://www.google.com/maps/contrib/118326836438563715653/reviews?hl=en-US",
+        "contributor_id": "118326836438563715653",
+        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWhBr7M94kBy7SrNe5iaEGuMyHa5Xs0fFWsxrhWfZKOD2I4ZTc=s64-c-rp-mo-br100",
+        "reviews": 4,
+        "photos": 0
+      },
+      "snippet": "Ik was al een tijdje op zoek naar iemand voor nieuwe zonneschermen en kwam toevallig bij Lumazon terecht, afspraak gemaakt en verteld wat ik zocht en gedeeld hoe mijn terras er uit ziet. Daarna alles netjes ingemeten en geplaatst. Ik ben er super blij mee, echt goed vakwerk. Dik aanbevolen, bedankt!🙏🏼",
+      "extracted_snippet": {
+        "original": "Ik was al een tijdje op zoek naar iemand voor nieuwe zonneschermen en kwam toevallig bij Lumazon terecht, afspraak gemaakt en verteld wat ik zocht en gedeeld hoe mijn terras er uit ziet. Daarna alles netjes ingemeten en geplaatst. Ik ben er super blij mee, echt goed vakwerk. Dik aanbevolen, bedankt!🙏🏼",
+        "translated": "I had been looking for someone for new awnings for a while and stumbled upon Lumazon by chance. I made an appointment, explained what I was looking for, and shared a picture of my patio. Then they measured and installed everything neatly. I am super happy with it; really good craftsmanship. Highly recommended, thanks!🙏🏼"
+      },
+      "likes": 0
+    },
+    {
+      "position": 3,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OdGJWTjZZV0YyVVU5cGIydzJMWEJ6VkVKYVNWRRAB!2m1!1s0x0:0x1a6df86c6eb55741!3m1!1s2@1:CAIQACodChtycF9oOmNtbVN6YWF2UU9pb2w2LXBzVEJaSVE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "a month ago",
@@ -55,34 +79,10 @@
       "likes": 0
     },
     {
-      "position": 3,
-      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xJM1UyUjNhVkZSWkY5WlpFRjFlbXh0UzFZMWNHYxAB!2m1!1s0x0:0x1a6df86c6eb55741!3m1!1s2@1:CAIQACodChtycF9oOlI3U2R3aVFRZF9ZZEF1emxtS1Y1cGc%7C%7C?hl=en-US",
-      "rating": 5,
-      "date": "3 months ago",
-      "iso_date": "2026-08-10T08:33:41Z",
-      "iso_date_of_last_edit": "2026-08-10T08:33:41Z",
-      "source": "Google",
-      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xJM1UyUjNhVkZSWkY5WlpFRjFlbXh0UzFZMWNHYxAB",
-      "user": {
-        "name": "Bee van Theren",
-        "link": "https://www.google.com/maps/contrib/118326836438563715653/reviews?hl=en-US",
-        "contributor_id": "118326836438563715653",
-        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWhBr7M94kBy7SrNe5iaEGuMyHa5Xs0fFWsxrhWfZKOD2I4ZTc=s64-c-rp-mo-br100",
-        "reviews": 4,
-        "photos": 0
-      },
-      "snippet": "Ik was al een tijdje op zoek naar iemand voor nieuwe zonneschermen en kwam toevallig bij Lumazon terecht, afspraak gemaakt en verteld wat ik zocht en gedeeld hoe mijn terras er uit ziet. Daarna alles netjes ingemeten en geplaatst. Ik ben er super blij mee, echt goed vakwerk. Dik aanbevolen, bedankt!🙏🏼",
-      "extracted_snippet": {
-        "original": "Ik was al een tijdje op zoek naar iemand voor nieuwe zonneschermen en kwam toevallig bij Lumazon terecht, afspraak gemaakt en verteld wat ik zocht en gedeeld hoe mijn terras er uit ziet. Daarna alles netjes ingemeten en geplaatst. Ik ben er super blij mee, echt goed vakwerk. Dik aanbevolen, bedankt!🙏🏼",
-        "translated": "I had been looking for someone for new awnings for a while and stumbled upon Lumazon by chance. I made an appointment, explained what I was looking for, and shared a picture of my patio. Then they measured and installed everything neatly. I am super happy with it; really good craftsmanship. Highly recommended, thanks!🙏🏼"
-      },
-      "likes": 0
-    },
-    {
       "position": 4,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21kSWJIZG5PRVJWYjFodVRITTFZMnhaTlZoQk5WRRAB!2m1!1s0x0:0x1a6df86c6eb55741!3m1!1s2@1:CAIQACodChtycF9oOmdIbHdnOERVb1huTHM1Y2xZNVhBNVE%7C%7C?hl=en-US",
       "rating": 5,
-      "date": "3 months ago",
+      "date": "4 months ago",
       "iso_date": "2026-08-09T18:58:49Z",
       "iso_date_of_last_edit": "2026-08-09T18:58:49Z",
       "source": "Google",
